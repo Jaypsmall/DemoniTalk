@@ -1,4 +1,3 @@
-
 # 😈 DemoniTalk (v2.0.2 - DemonicAI Edition)   ![Android](https://img.shields.io/badge/Android-181717?style=flat&logo=android&logoColor=green) ![Kotlin](https://img.shields.io/badge/Kotlin-181717?style=flat&logo=kotlin&logoColor=C81AEE)  <a href="https://kotlinlang.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" height="25" alt="Kotlin" />
 
 ## 😈 DemoniTalk — AI, Root & Accessibility Voice Automation Engine <a href="https://kotlinlang.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" height="25" alt="Kotlin" /><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg" height="25" alt="Android" />
@@ -20,8 +19,8 @@
 ---
 
 <p align="center">
-  <img src="https://github.com/Jaypsmall/DemoniTalk/raw/master-v2/assets/1.png" width="30%" />
-  <img src="https://github.com/Jaypsmall/DemoniTalk/raw/master-v2/assets/2.png" width="30%" />
+  <img src="https://github.com/Jaypsmall/DemoniTalk/raw/master-v2/assets/1.png" width="40%" />
+  <img src="https://github.com/Jaypsmall/DemoniTalk/raw/master-v2/assets/2.png" width="40%" />
 </p>
 
 ---
@@ -48,8 +47,8 @@
 ---
 
 <p align="center">
-  <img src="https://github.com/Jaypsmall/DemoniTalk/raw/master-v2/assets/4.png" width="30%" />
-  <img src="https://github.com/Jaypsmall/DemoniTalk/raw/master-v2/assets/5.png" width="30%" />  
+  <img src="https://github.com/Jaypsmall/DemoniTalk/raw/master-v2/assets/4.png" width="40%" />
+  <img src="https://github.com/Jaypsmall/DemoniTalk/raw/master-v2/assets/5.png" width="40%" />  
 </p>
 
 ---
