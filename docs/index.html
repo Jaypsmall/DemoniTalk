@@ -1,803 +1,386 @@
-﻿<!DOCTYPE html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="es">
 <head>
-
   <meta charset="UTF-8">
-
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>DemoniTalk | Demonic Edition</title>
+  <title>DemoniTalk | Edición Demoníaca</title>
 
-  <meta
-    name="description"
-    content="DemoniTalk v2.0.1 - Advanced voice assistant and root automation engine for Android."
-  >
+  <meta name="description" content="DemoniTalk v2.0.1 - Asistente de voz avanzado y motor de automatización root para Android.">
+  <meta name="theme-color" content="#05070A">
 
-  <meta name="theme-color" content="#070707">
-
-  <meta
-    property="og:title"
-    content="DemoniTalk | Demonic Edition"
-  >
-
-  <meta
-    property="og:description"
-    content="Voice assistant and root automation engine for Android."
-  >
-
+  <meta property="og:title" content="DemoniTalk | Edición Demoníaca">
+  <meta property="og:description" content="Asistente de voz y motor de automatización root para Android.">
   <meta property="og:type" content="website">
-
-  <meta
-    property="og:image"
-    content="assets/2.png"
-  >
+  <meta property="og:image" content="assets/demoni-talk.png">
 
   <link rel="stylesheet" href="style.css">
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
-
 
 <body>
 
+<div class="background-grid"></div>
+<div class="glow glow-red"></div>
+<div class="glow glow-yellow"></div>
 
-  <!-- =========================
-       NAVIGATION
-  ========================== -->
+<!-- =========================================================
+     NAVBAR
+========================================================= -->
+<header class="navbar">
+  <div class="nav-container">
 
-  <nav class="navbar">
+    <a href="https://jaypsmall.github.io/DemoniTalk/" class="brand">
+      <span class="brand-logo-icon">😈</span>
+      <span class="brand-name">
+        <span class="de">De</span><span class="moni">moni</span><span class="talk">Talk</span>
+      </span>
+    </a>
 
-    <div class="nav-container">
+    <nav class="nav-links">
+      <a href="#interface">Interfaz</a>
+      <a href="#features">Características</a>
+      <a href="#requirements">Requisitos</a>
 
-
-      <!-- BRAND -->
-
-      <a href="#" class="nav-brand">
-
-        <span class="nav-brand-icon">😈</span>
-
-        <span class="nav-brand-text">
-          <span class="de">De</span><span class="moni">moni</span><span class="talk">Talk</span>
-        </span>
-
-      </a>
-
-
-      <!-- NAVIGATION LINKS -->
-
-      <div class="nav-links">
-
-
-        <a href="#interface" class="nav-link">
-          INTERFACE
-        </a>
-
-
-        <a href="#features" class="nav-link">
-          FEATURES
-        </a>
-
-
-        <a href="#requirements" class="nav-link">
-          REQUIREMENTS
-        </a>
-
-
-        <!-- DEMONI APPS -->
-
-        <div class="apps-menu">
-
-          <button
-            class="nav-link apps-button"
-            id="appsButton"
-            type="button"
-            aria-expanded="false"
-            aria-haspopup="true">
-
-            DEMONI APPS
-            <span class="dropdown-arrow">▼</span>
-
-          </button>
-
-
-          <div
-            class="apps-dropdown"
-            id="appsDropdown">
-        
-            <a
-                href="https://jaypsmall.github.io/DemoniTalk/"
-                class="app-item current-app">
-        
-                <span class="app-icon">😈</span>
-        
-                <span class="app-info">
-                    <strong>DemoniTalk</strong>
-                    <small>Current app</small>
-                </span>
-        
-            </a>
-        
-            <a
-                href="https://jaypsmall.github.io/DemoniTalk-Pro/"
-                class="app-item">
-        
-                <span class="app-icon">👑</span>
-        
-                <span class="app-info">
-                    <strong>DemoniTalk Pro</strong>
-                    <small>Professional edition</small>
-                </span>
-        
-            </a>
-        
-            <a
-                href="https://jaypsmall.github.io/DemoniDraw/"
-                class="app-item">
-        
-                <span class="app-icon">🎨</span>
-        
-                <span class="app-info">
-                    <strong>DemoniDraw</strong>
-                    <small>Gesture automation</small>
-                </span>
-        
-            </a>
-        
-            <a
-                href="https://jaypsmall.github.io/DemoniWifi/"
-                class="app-item">
-        
-                <span class="app-icon">📡</span>
-        
-                <span class="app-info">
-                    <strong>DemoniWifi</strong>
-                    <small>WiFi utilities</small>
-                </span>
-        
-            </a>
-        
-        </div>
-        
-        </div>
-
-        <!-- THEME -->
-
-        <button
-          id="themeButton"
-          class="theme-button"
-          aria-label="Change theme"
-          aria-pressed="false">
-
-          ☀️
-
+      <!-- DEMONI APPS DROPDOWN -->
+      <div class="apps-menu">
+        <button class="apps-button" id="appsButton" type="button" aria-expanded="false" aria-haspopup="true">
+          DEMONI APPS <span class="dropdown-arrow">▼</span>
         </button>
 
+        <div class="apps-dropdown" id="appsDropdown">
+          <a href="https://jaypsmall.github.io/DemoniTalk/" class="app-item current-app">
+            <span class="app-icon">😈</span>
+            <span class="app-info">
+              <strong>DemoniTalk</strong>
+              <small>Aplicación actual</small>
+            </span>
+          </a>
 
+          <a href="https://jaypsmall.github.io/DemoniTalk-Pro/" class="app-item">
+            <span class="app-icon">👑</span>
+            <span class="app-info">
+              <strong>DemoniTalk Pro</strong>
+              <small>Edición profesional</small>
+            </span>
+          </a>
+
+          <a href="https://jaypsmall.github.io/DemoniDraw/" class="app-item">
+            <span class="app-icon">🎨</span>
+            <span class="app-info">
+              <strong>DemoniDraw</strong>
+              <small>Automatización por gestos</small>
+            </span>
+          </a>
+
+          <a href="https://jaypsmall.github.io/DemoniWifi/" class="app-item">
+            <span class="app-icon">📡</span>
+            <span class="app-info">
+              <strong>DemoniWifi</strong>
+              <small>Utilidades WiFi</small>
+            </span>
+          </a>
+        </div>
       </div>
+    </nav>
 
+    <div class="nav-actions">
+      <button id="themeButton" class="theme-button" type="button" aria-label="Cambiar tema" aria-pressed="false">
+        ☀️
+      </button>
+      <a href="https://github.com/Jaypsmall/DemoniTalk" target="_blank" rel="noopener noreferrer" class="nav-github">
+        GitHub ↗
+      </a>
     </div>
 
-  </nav>
+  </div>
+</header>
 
+<!-- =========================================================
+     HERO
+========================================================= -->
+<main>
+  <section class="hero">
 
+    <div class="hero-content">
 
-  <!-- =========================
-       HERO
-  ========================== -->
-
-  <header>
-
-    <div class="hero container">
-
-
-      <div class="logo-icon">
-        😈
+      <div class="status">
+        <span class="status-dot"></span>
+        EDICIÓN DEMONÍACA · v2.0.1
       </div>
 
-
-      <h1 class="logo-title">
-
-        <span class="de">De</span><span class="moni">moni</span><span class="talk">Talk</span>
-
+      <h1 class="hero-title-stack">
+        <span><span class="title-de">DE</span><span class="title-moni">MONI</span></span>
+        <span class="title-talk">TALK</span>
       </h1>
 
-
-      <div class="edition">
-
-        DEMONIC EDITION · v2.0.1
-
-      </div>
-
-
-      <p>
-
-        Advanced voice assistant and automation engine
-        for rooted Android devices.
-
+      <p class="hero-subtitle">
+        Asistente de voz avanzado y motor de automatización para dispositivos Android root.
       </p>
 
+      <p class="hero-description">
+        Control por voz interactivo mediante interfaz flotante sobre otras apps, macros táctiles y automatización con privilegios root.
+      </p>
 
-      <div class="buttons">
-
-
-        <a
-          class="button primary"
-          href="https://github.com/Jaypsmall/DemoniTalk/releases/download/demoni/DemoniTalk_v2.0.1_AI.apk">
-
-          ↓ DOWNLOAD APK · v2.0.1
-
+      <div class="hero-buttons">
+        <a href="https://github.com/Jaypsmall/DemoniTalk/releases/download/demoni/DemoniTalk_v2.0.1_AI.apk" class="button button-primary" target="_blank" rel="noopener noreferrer">
+          ↓ DESCARGAR APK · v2.0.1
         </a>
 
-
-        <a
-          class="button secondary"
-          href="https://github.com/Jaypsmall/DemoniTalk"
-          target="_blank"
-          rel="noopener">
-
-          VIEW SOURCE
-
+        <a href="https://github.com/Jaypsmall/DemoniTalk" target="_blank" rel="noopener noreferrer" class="button button-secondary">
+          ★ STAR EN GITHUB
         </a>
+      </div>
 
-
+      <div class="hero-tags">
+        <span>ANDROID 8.0+</span>
+        <span>CONTROL POR VOZ</span>
+        <span>ROOT READY</span>
+        <span>MACROS TÁCTILES</span>
       </div>
 
     </div>
 
-  </header>
-
-
-
-  <!-- =========================
-       SCREENSHOTS
-  ========================== -->
-
-  <section id="interface">
-
-    <div class="container">
-
-
-      <h2 class="section-title">
-
-        📱 <span>Interface</span>
-
-      </h2>
-
-
-      <div class="screenshots">
-
-
-        <div class="screenshot-card">
-
-          <img
-            id="screen1"
-            src="assets/1.png"
-            alt="DemoniTalk dark interface screenshot">
-
-        </div>
-        
-
-        <div class="screenshot-card">
-
-          <img
-            id="screen2"
-            src="assets/2.png"
-            alt="DemoniTalk dark interface screenshot">
-
-        </div>
-
-
-      </div>
-
+    <!-- HERO BANNER IMAGE -->
+    <div class="hero-image-container">
+      <img src="assets/demoni-talk.png" alt="DemoniTalk Banner" class="hero-banner-img">
     </div>
 
   </section>
 
+  <!-- =========================================================
+       STATS
+  ========================================================= -->
+  <section class="stats">
+    <div class="stat">
+      <strong>06</strong>
+      <span>MÓDULOS CLAVE</span>
+    </div>
+    <div class="stat">
+      <strong>API 26</strong>
+      <span>ANDROID 8.0+</span>
+    </div>
+    <div class="stat">
+      <strong>ROOT</strong>
+      <span>NIVEL DE SISTEMA</span>
+    </div>
+    <div class="stat">
+      <strong>v2.0.1</strong>
+      <span>EDICIÓN ACTUAL</span>
+    </div>
+  </section>
 
+  <!-- =========================================================
+       SCREENSHOTS / INTERFACE
+  ========================================================= -->
+  <section id="interface" class="section">
 
-  <!-- =========================
+    <div class="section-heading">
+      <span class="section-label">// INTERFAZ</span>
+      <h2>Capturas y <span>Diseño.</span></h2>
+      <p>Vista de la interfaz flotante y controles del asistente de voz.</p>
+    </div>
+
+    <div class="screenshots-grid">
+      <div class="screenshot-card">
+        <img id="screen1" src="assets/1.png" alt="Captura 1 de la interfaz de DemoniTalk">
+      </div>
+      <div class="screenshot-card">
+        <img id="screen2" src="assets/2.png" alt="Captura 2 de la interfaz de DemoniTalk">
+      </div>
+    </div>
+
+  </section>
+
+  <!-- =========================================================
        FEATURES
-  ========================== -->
+  ========================================================= -->
+  <section id="features" class="section">
 
-  <section id="features">
+    <div class="section-heading">
+      <span class="section-label">// CARACTERÍSTICAS</span>
+      <h2>Control por voz. <span>Automatización root.</span></h2>
+      <p>Diseñado para comandos rápidos, macros y ejecución sobre otras aplicaciones.</p>
+    </div>
 
-    <div class="container">
+    <div class="feature-grid">
 
+      <article class="feature-card">
+        <div class="feature-number">01</div>
+        <div class="feature-icon">🎙️</div>
+        <h3>Asistente de Voz</h3>
+        <p>Control por voz interactivo mediante una interfaz flotante que funciona encima de otras aplicaciones.</p>
+      </article>
 
-      <h2 class="section-title">
+      <article class="feature-card">
+        <div class="feature-number">02</div>
+        <div class="feature-icon">⚡</div>
+        <h3>Automatización Root</h3>
+        <p>Ejecuta disparadores personalizados, comandos de consola y automatización a nivel de sistema con privilegios root.</p>
+      </article>
 
-        ⚡ <span>Features</span>
+      <article class="feature-card">
+        <div class="feature-number">03</div>
+        <div class="feature-icon">👆</div>
+        <h3>Macros Táctiles</h3>
+        <p>Encadena toques, deslizamientos, retardos y eventos de teclas para crear secuencias interactivas programables.</p>
+      </article>
 
-      </h2>
+      <article class="feature-card">
+        <div class="feature-number">04</div>
+        <div class="feature-icon">🔄</div>
+        <h3>Modos de Captura</h3>
+        <p>Elige entre escucha continua o activación manual pulsar para hablar.</p>
+      </article>
 
+      <article class="feature-card">
+        <div class="feature-number">05</div>
+        <div class="feature-icon">🎨</div>
+        <h3>Interfaz Demoníaca</h3>
+        <p>Temas oscuro y claro con respuesta visual dinámica y herramientas de configuración.</p>
+      </article>
 
-      <div class="features">
-
-
-        <div class="feature">
-
-          <div class="feature-icon">
-            🎙️
-          </div>
-
-          <h3>
-            Voice Assistant
-          </h3>
-
-          <p>
-            Interactive voice control through a floating
-            interface that works over other applications.
-          </p>
-
-        </div>
-
-
-        <div class="feature">
-
-          <div class="feature-icon">
-            ⚡
-          </div>
-
-          <h3>
-            Root Automation
-          </h3>
-
-          <p>
-            Execute custom triggers, console commands
-            and system-level automation with root privileges.
-          </p>
-
-        </div>
-
-
-        <div class="feature">
-
-          <div class="feature-icon">
-            👆
-          </div>
-
-          <h3>
-            Touch Macros
-          </h3>
-
-          <p>
-            Chain taps, swipes, delays and keyevents
-            to create programmable interaction sequences.
-          </p>
-
-        </div>
-
-
-        <div class="feature">
-
-          <div class="feature-icon">
-            🔄
-          </div>
-
-          <h3>
-            Capture Modes
-          </h3>
-
-          <p>
-            Choose between continuous listening or
-            manual push-to-activate operation.
-          </p>
-
-        </div>
-
-
-        <div class="feature">
-
-          <div class="feature-icon">
-            🎨
-          </div>
-
-          <h3>
-            Demonic Interface
-          </h3>
-
-          <p>
-            Dark and light themes with dynamic visual
-            feedback and configuration tools.
-          </p>
-
-        </div>
-
-
-        <div class="feature">
-
-          <div class="feature-icon">
-            📦
-          </div>
-
-          <h3>
-            Import / Export
-          </h3>
-
-          <p>
-            Manage command and macro configurations
-            through local files.
-          </p>
-
-        </div>
-
-
-      </div>
+      <article class="feature-card">
+        <div class="feature-number">06</div>
+        <div class="feature-icon">📦</div>
+        <h3>Importar / Exportar</h3>
+        <p>Gestiona configuraciones de comandos y macros mediante archivos locales.</p>
+      </article>
 
     </div>
 
   </section>
 
-
-
-  <!-- =========================
+  <!-- =========================================================
        REQUIREMENTS
-  ========================== -->
+  ========================================================= -->
+  <section id="requirements" class="section requirements-section">
 
-  <section
-    id="requirements"
-    class="requirements">
+    <div class="section-heading">
+      <span class="section-label">// REQUISITOS DEL SISTEMA</span>
+      <h2>Listos para la <span>ejecución.</span></h2>
+      <p>Asegúrate de cumplir con los requisitos previos para las funciones de automatización.</p>
+    </div>
 
-    <div class="container">
-
-
-      <h2 class="section-title">
-
-        🛠️ <span>Requirements</span>
-
-      </h2>
-
-
-      <div class="requirements-box">
-
-
-        <div class="requirement">
-
-          <div class="requirement-icon">
-            📱
-          </div>
-
-          <strong>
-            Android 8.0+
-          </strong>
-
-          <p>
-            API 26 or newer
-          </p>
-
-        </div>
-
-
-        <div class="requirement">
-
-          <div class="requirement-icon">
-            🔓
-          </div>
-
-          <strong>
-            Root Access
-          </strong>
-
-          <p>
-            Magisk or KernelSU
-          </p>
-
-        </div>
-
-
-        <div class="requirement">
-
-          <div class="requirement-icon">
-            ♿
-          </div>
-
-          <strong>
-            Accessibility
-          </strong>
-
-          <p>
-            Required for automation features
-          </p>
-
-        </div>
-
-
-        <div class="requirement">
-
-          <div class="requirement-icon">
-            🪟
-          </div>
-
-          <strong>
-            Overlay Permission
-          </strong>
-
-          <p>
-            Required for the floating interface
-          </p>
-
-        </div>
-
-
+    <div class="requirements-box">
+      <div class="requirement">
+        <div class="requirement-icon">📱</div>
+        <strong>Android 8.0+</strong>
+        <p>API 26 o superior</p>
       </div>
 
+      <div class="requirement">
+        <div class="requirement-icon">🔓</div>
+        <strong>Acceso Root</strong>
+        <p>Magisk o KernelSU</p>
+      </div>
 
-      <p class="requirements-note">
+      <div class="requirement">
+        <div class="requirement-icon">♿</div>
+        <strong>Accesibilidad</strong>
+        <p>Necesario para funciones de automatización</p>
+      </div>
 
-        Root access gives DemoniTalk permission to run system commands
-        and automation actions. Install only on devices you control.
-
-      </p>
-
-
+      <div class="requirement">
+        <div class="requirement-icon">🪟</div>
+        <strong>Permiso de Superposición</strong>
+        <p>Necesario para la interfaz flotante</p>
+      </div>
     </div>
+
+    <p class="requirements-note">
+      El acceso root otorga a DemoniTalk permiso para ejecutar comandos del sistema y acciones de automatización. Instálalo solo en dispositivos bajo tu control.
+    </p>
 
   </section>
+</main>
 
-
-
-  <!-- =========================
-       FOOTER
-  ========================== -->
-
-  <footer>
-
-    <div class="container">
-
-
-      <div class="footer-logo">
-
-        <span class="de">De</span><span class="moni">moni</span><span class="talk">Talk</span>
-
-      </div>
-
-
-      <div class="version">
-
-        Demonic Edition · v2.0.1
-
-      </div>
-
-
-      <p>
-        Built for Android automation and experimentation.
-      </p>
-
-
-      <p>
-        © 2026 Jaypsmall
-      </p>
-
-
+<!-- =========================================================
+     FOOTER
+========================================================= -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-logo">
+      <span class="de">De</span><span class="moni">moni</span><span class="talk">Talk</span>
     </div>
+    <div class="version">Edición Demoníaca · v2.0.1</div>
+    <p>Creado para la automatización y experimentación en Android.</p>
+    <p>© 2026 Jaypsmall</p>
+  </div>
+</footer>
 
-  </footer>
-
-
-
-  <!-- =========================
-       THEME + NAVIGATION LOGIC
-  ========================== -->
-
-  <script>
-
-
-    const body =
-      document.body;
-
-
-    const themeButton =
-      document.getElementById("themeButton");
-
-
-    const appsButton =
-      document.getElementById("appsButton");
-
-
-    const appsDropdown =
-      document.getElementById("appsDropdown");
-
-
-    const screen1 =
-      document.getElementById("screen1");
-
-
-    const screen2 =
-      document.getElementById("screen2");
-
-
-    const themeColor =
-      document.querySelector(
-        'meta[name="theme-color"]'
-      );
-
-
-
-    /* =========================
-       SCREENSHOTS
-    ========================== */
+<!-- =========================================================
+     JAVASCRIPT (Dropdown + Theme)
+========================================================= -->
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const body = document.body;
+    const themeButton = document.getElementById("themeButton");
+    const appsButton = document.getElementById("appsButton");
+    const appsDropdown = document.getElementById("appsDropdown");
+    const screen1 = document.getElementById("screen1");
+    const screen2 = document.getElementById("screen2");
+    const themeColor = document.querySelector('meta[name="theme-color"]');
 
     const screenshots = {
-
-
       dark: [
-
         "assets/1.png",
-
         "assets/2.png"
-
       ],
-
-
       light: [
-
         "assets/4.png",
-
         "assets/5.png"
-
       ]
-
     };
 
-
-
-    /* =========================
-       THEME
-    ========================== */
-
-    let lightMode =
-      localStorage.getItem("demonitalk-theme") === "light";
-
+    let lightMode = localStorage.getItem("demonitalk-theme") === "light";
 
     function applyTheme() {
-
-
-      body.classList.toggle(
-        "light",
-        lightMode
-      );
-
-
-      screen1.src =
-        screenshots[
-          lightMode ? "light" : "dark"
-        ][0];
-
-
-      screen2.src =
-        screenshots[
-          lightMode ? "light" : "dark"
-        ][1];
-
-
-      themeButton.textContent =
-        lightMode ? "🌙" : "☀️";
-
-
-      themeButton.setAttribute(
-        "aria-label",
-        lightMode
-          ? "Switch to dark theme"
-          : "Switch to light theme"
-      );
-
-
-      themeButton.setAttribute(
-        "aria-pressed",
-        String(lightMode)
-      );
-
-
-      themeColor.setAttribute(
-        "content",
-        lightMode
-          ? "#f3f3f3"
-          : "#070707"
-      );
-
+      body.classList.toggle("light", lightMode);
+      screen1.src = screenshots[lightMode ? "light" : "dark"][0];
+      screen2.src = screenshots[lightMode ? "light" : "dark"][1];
+      themeButton.textContent = lightMode ? "🌙" : "☀️";
+      themeButton.setAttribute("aria-label", lightMode ? "Cambiar a tema oscuro" : "Cambiar a tema claro");
+      themeButton.setAttribute("aria-pressed", String(lightMode));
+      if (themeColor) {
+        themeColor.setAttribute("content", lightMode ? "#D1D5D8" : "#05070A");
+      }
     }
-
 
     applyTheme();
 
+    themeButton.addEventListener("click", function () {
+      lightMode = !lightMode;
+      localStorage.setItem("demonitalk-theme", lightMode ? "light" : "dark");
+      applyTheme();
+    });
 
+    appsButton.addEventListener("click", function (event) {
+      event.preventDefault();
+      event.stopPropagation();
+      const isOpen = appsDropdown.classList.contains("show");
+      appsDropdown.classList.toggle("show", !isOpen);
+      appsButton.setAttribute("aria-expanded", String(!isOpen));
+    });
 
-    themeButton.addEventListener(
-      "click",
-      () => {
-
-        lightMode = !lightMode;
-
-        localStorage.setItem(
-          "demonitalk-theme",
-          lightMode ? "light" : "dark"
-        );
-
-        applyTheme();
-
+    document.addEventListener("click", function (event) {
+      if (!event.target.closest(".apps-menu")) {
+        appsDropdown.classList.remove("show");
+        appsButton.setAttribute("aria-expanded", "false");
       }
-    );
+    });
 
-
-
-    /* =========================
-       DEMONI APPS DROPDOWN
-    ========================== */
-
-    appsButton.addEventListener(
-      "click",
-      (event) => {
-
-        event.stopPropagation();
-
-        const isOpen =
-          appsDropdown.classList.toggle("open");
-
-        appsButton.setAttribute(
-          "aria-expanded",
-          String(isOpen)
-        );
-
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape") {
+        appsDropdown.classList.remove("show");
+        appsButton.setAttribute("aria-expanded", "false");
       }
-    );
-
-
-
-    /* CLOSE DROPDOWN OUTSIDE */
-
-    document.addEventListener(
-      "click",
-      (event) => {
-
-        if (
-          !appsDropdown.contains(event.target) &&
-          !appsButton.contains(event.target)
-        ) {
-
-          appsDropdown.classList.remove("open");
-
-          appsButton.setAttribute(
-            "aria-expanded",
-            "false"
-          );
-
-        }
-
-      }
-    );
-
-
-
-    /* CLOSE DROPDOWN AFTER SELECTING APP */
-
-    document
-      .querySelectorAll(".app-item")
-      .forEach(
-        (item) => {
-
-          item.addEventListener(
-            "click",
-            () => {
-
-              appsDropdown.classList.remove(
-                "open"
-              );
-
-              appsButton.setAttribute(
-                "aria-expanded",
-                "false"
-              );
-
-            }
-          );
-
-        }
-      );
-
-
-  </script>
-
+    });
+  });
+</script>
 
 </body>
 </html>
-
-
