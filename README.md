@@ -72,10 +72,13 @@
 
 ## 🔗 Familia Demoni Apps
 
-* **😈 DemoniTalk:** [https://jaypsmall.github.io/DemoniTalk/](https://jaypsmall.github.io/DemoniTalk/) — Edición estándar.
-* **👑 DemoniTalk Pro:** [https://jaypsmall.github.io/DemoniTalk-Pro/](https://jaypsmall.github.io/DemoniTalk-Pro/) — Edición profesional con doble reconocimiento de voz, accesibilidad y modo IA.
-* **🎨 DemoniDraw:** [https://jaypsmall.github.io/DemoniDraw/](https://jaypsmall.github.io/DemoniDraw/) — Automatización por gestos y figuras preconfiguradas (aplicación actual).
-* **📡 DemoniWifi:** [https://jaypsmall.github.io/DemoniWifi/](https://jaypsmall.github.io/DemoniWifi/) — Utilidades WiFi.
+
+| Aplicación | Enlace | Descripción |
+| :--- | :--- | :--- |
+| **😈 DemoniTalk** | *(Actual)* (https://jaypsmall.github.io/DemoniTalk/) | Edición estándar. |
+| **👑 DemoniTalk Pro** | [Github Pages] | [GitHub Pages](https://jaypsmall.github.io/DemoniTalk-Pro/) | Doble reconocimiento de voz, accesibilidad y modo IA. |
+| **🎨 DemoniDraw** | [GitHub Pages](https://jaypsmall.github.io/DemoniDraw/) | Automatización mediante gestos y figuras preconfiguradas. |
+| **📡 DemoniWifi**  | [GitHub Pages](https://jaypsmall.github.io/DemoniWifi/) | Utilidades y auditoría Wi-Fi. |
 
 ---
 
