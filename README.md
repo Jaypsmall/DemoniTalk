@@ -75,8 +75,8 @@
 
 | Aplicación | Enlace | Descripción |
 | :--- | :--- | :--- |
-| **😈 DemoniTalk** | [GitHub Pages](https://jaypsmall.github.io/DemoniTalk/) | Edición estándar. |
-| **👑 DemoniTalk Pro** *(actual)* | [GitHub Pages](https://jaypsmall.github.io/DemoniTalk-Pro/) | Doble reconocimiento de voz, accesibilidad y modo IA. |
+| **😈 DemoniTalk** *(actual)* | [GitHub Pages](https://jaypsmall.github.io/DemoniTalk/) | Edición estándar. |
+| **👑 DemoniTalk Pro** | [GitHub Pages](https://jaypsmall.github.io/DemoniTalk-Pro/) | Doble reconocimiento de voz, accesibilidad y modo IA. |
 | **🎨 DemoniDraw** | [GitHub Pages](https://jaypsmall.github.io/DemoniDraw/) | Automatización mediante gestos y figuras preconfiguradas. |
 | **📡 DemoniWifi**  | [GitHub Pages](https://jaypsmall.github.io/DemoniWifi/) | Utilidades y auditoría Wi-Fi. |
 
